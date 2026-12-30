@@ -41,7 +41,7 @@
     "@nuxt/schema": "4.7.1",
     "@nuxt/test-utils": "4.0.3",
     "@types/node": "24.19.5",
-    "@vue/test-utils": "2.4.11",
+    "@vue/test-utils": "2.6.0",
     "eslint": "10.17.0",
     "happy-dom": "20.14.6",
     "nuxt": "4.7.1",
